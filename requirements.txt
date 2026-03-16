@@ -1,0 +1,11 @@
+
+numpy
+pandas
+torch
+transformers
+jupyter
+streamlit
+plotly
+fairlearn
+matplotlib
+scikit-learn
